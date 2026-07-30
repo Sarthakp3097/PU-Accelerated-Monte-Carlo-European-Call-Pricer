@@ -1,0 +1,5 @@
+.venv/
+*.o
+mc_pricer
+mc_pricer_reduce
+.DS_Store
